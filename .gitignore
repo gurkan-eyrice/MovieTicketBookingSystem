@@ -1,0 +1,81 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+.vscode/
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Web/ASP.NET temp files
+**/App_Data/Logs/
+
+# SQL Server localDB
+*.mdf
+*.ldf
+
+# Entity Framework Migrations
+Migrations/
+
+# Rider settings
+.idea/
+
+# Logs
+*.log
+
+# appsettings (if you store sensitive data inside)
+appsettings.json
+appsettings.Development.json
+
+# ReSharper files
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains Rider
+.idea/
+
+# NCrunch
+*.ncrunch*
+.*crunch*.local.xml
+
+# Backup & temp files
+*.bak
+*.tmp
+*.temp
+~$*
+
+# Publish folder
+publish/
+Release/
+Debug/
+
+# NuGet packages
+*.nupkg
+**/packages/*
+*.snupkg
+
+# Other
+*.db
+*.sqlite
+
+# Ignore generated UI designer files (if needed)
+*.Designer.cs
+
+# Local test results
+TestResults/
